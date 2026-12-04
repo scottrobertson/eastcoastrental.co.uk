@@ -1,11 +1,7 @@
 # eastcoastrental.co.uk
 
-A Jekyll site. GitHub Pages builds it from the `gh-pages` branch with its own Jekyll version, so the Gemfile only affects local builds. The README also has a Netlify badge.
+One static page, `index.html`, with its CSS inline. There is no build step and nothing to install.
 
-## Running it
+Cloudflare serves the repo root from the `main` branch.
 
-- `bundle install`
-- `bundle exec jekyll serve` then open http://localhost:4000
-- `bundle exec jekyll build` writes the site to `_site`
-
-There are no tests. A clean `jekyll build` is the check.
+To look at it locally, open `index.html` in a browser.
