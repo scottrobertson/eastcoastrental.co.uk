@@ -1,3 +1,3 @@
 # eastcoastrental.co.uk
 
-One static page, `index.html`. No build step.
+One static page, `public/index.html`. No build step.
