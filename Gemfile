@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-ruby '3.2.2'
+ruby '4.0.10'
 
 # http://github.com/markpundsack/heroku-buildpack-jekyll.git
 
